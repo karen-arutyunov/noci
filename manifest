@@ -1,0 +1,13 @@
+: 1
+name: noci
+version: 0.1.0-a.0.z
+language: c++
+summary: noci C++ executable
+license: other: proprietary ; Not free/open source.
+description-file: README.md
+url: https://example.org/noci
+email: karen@codesynthesis.com
+#build-error-email: karen@codesynthesis.com
+depends: * build2 >= 0.18.0
+depends: * bpkg >= 0.18.0
+#depends: libhello ^1.0.0
