@@ -1,0 +1,6 @@
+: 1
+name: noci
+version: 0.1.0-a.0.20261223170805.73f6b3afa288
+language: c++
+summary: noci C++ executable
+license: other: proprietary; Not free/open source.
